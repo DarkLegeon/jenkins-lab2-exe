@@ -1,5 +1,8 @@
-apply plugin: 'java'
-apply plugin: 'application'
+plugins {
+    id 'java'
+    id 'application'
+    id 'edu.sc.seis.launch4j' version '2.5.4'  // ← ДОБАВЛЕНО
+}
 
 repositories {
     // jcenter()
@@ -12,4 +15,8 @@ mainClassName = 'SwingDemo'
 dependencies {
     implementation 'org.slf4j:slf4j-api:1.7.7'
     testImplementation 'junit:junit:4.11'
+}
+
+launch4j {
+    mainClassName = 'SwingDemo'
 }
