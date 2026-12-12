@@ -1,0 +1,15 @@
+apply plugin: 'java'
+apply plugin: 'application'
+
+repositories {
+    // jcenter()
+    mavenCentral()
+}
+
+// Указываем главный класс приложения
+mainClassName = 'SwingDemo'
+
+dependencies {
+    implementation 'org.slf4j:slf4j-api:1.7.7'
+    testImplementation 'junit:junit:4.11'
+}
